@@ -1,0 +1,25 @@
+{
+  "users": {
+    "756433563326349342": {
+      "totalMs": null,
+      "active": null,
+      "fivemName": "kuti will",
+      "offlineSince": null,
+      "lastPunishMs": null
+    },
+    "1105451595707191316": {
+      "totalMs": 4915552,
+      "active": null,
+      "fivemName": null,
+      "offlineSince": null,
+      "lastPunishMs": 1766773933673
+    },
+    "1394757922223030343": {
+      "totalMs": 2427593,
+      "active": null,
+      "fivemName": null,
+      "offlineSince": null,
+      "lastPunishMs": null
+    }
+  }
+}
